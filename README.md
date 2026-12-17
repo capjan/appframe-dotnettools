@@ -1,6 +1,6 @@
 # <p align="center">DotNetTools</p>
 
-![GitHub](https://img.shields.io/github/license/Chips100/clr2ts.svg)
+[MIT-Lizenz · Copyright Dataport AöR](./LICENCE)
 
 ## Über das Projekt
 
@@ -42,4 +42,3 @@ Derzeit ist eine Beteiligung durch Dritte noch nicht möglich. Wir arbeiten an d
 ## Kontakt
 
 Wenn ihr Fragen, Anmerkungen und Anregungen zu AppFrameDotNet oder einzelnen Komponenten habt, meldet euch gerne bei uns. Schreibt dafür einfach eine E-Mail an: [appframe@dataport.de](mailto:appframe@dataport.de).
-
